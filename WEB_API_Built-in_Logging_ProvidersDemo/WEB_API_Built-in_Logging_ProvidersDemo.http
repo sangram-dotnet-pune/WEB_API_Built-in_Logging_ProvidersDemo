@@ -1,0 +1,6 @@
+@WEB_API_Built_in_Logging_ProvidersDemo_HostAddress = http://localhost:5047
+
+GET {{WEB_API_Built_in_Logging_ProvidersDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
